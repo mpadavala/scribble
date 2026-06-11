@@ -1,0 +1,64 @@
+{
+    "title": "The Lunar Chronicles",
+    "subtitle": "Marissa Meyer's Sci-Fi Fairy Tale Retelling -- Where Cinderella Is a Cyborg",
+    "blocks": [
+        {
+            "heading": "Series Overview",
+            "body": "Four books retelling classic fairy tales set in a futuristic world with cyborgs, a lunar colony, and a deadly plague. Cinderella, Red Riding Hood, Rapunzel, and Snow White reimagined as fierce heroines fighting an evil queen.",
+            "icon": "book"
+        },
+        {
+            "heading": "Cinder (Book 1 -- Cinderella)",
+            "body": "Linh Cinder is a cyborg mechanic in New Beijing. Instead of a glass slipper, she has a metal foot. She meets Prince Kai at her market booth and uncovers a secret about her identity that could change the fate of Earth.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Scarlet (Book 2 -- Red Riding Hood)",
+            "body": "Scarlet Benoit searches for her missing grandmother in France. She teams up with a mysterious street fighter called Wolf. The 'big bad wolf' twist is that Wolf is a genetically modified Lunar soldier.",
+            "icon": "warning"
+        },
+        {
+            "heading": "Cress (Book 3 -- Rapunzel)",
+            "body": "Crescent Moon is a hacker trapped in a satellite (her tower) orbiting Earth. She's been spying for Queen Levana but secretly helps the rebels. Her 'letting down her hair' is when she crashes to Earth.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "Winter (Book 4 -- Snow White)",
+            "body": "Princess Winter of Luna is the fairest of them all, and her stepmother Queen Levana despises her for it. Winter refuses to use her Lunar gift of mind control, causing hallucinations. The final revolution begins.",
+            "icon": "star"
+        },
+        {
+            "heading": "Queen Levana -- The Villain",
+            "body": "Ruler of Luna (the Moon colony) with the power to manipulate bioelectricity and control minds. She wants to conquer Earth through a forced marriage to Emperor Kai. Scarred, vain, and utterly ruthless.",
+            "icon": "warning"
+        }
+    ],
+    "flow": {
+        "title": "The Crew Assembles",
+        "steps": ["Cinder escapes prison", "Scarlet & Wolf join", "Cress rescued from satellite", "Winter allies on Luna", "Revolution!"]
+    },
+    "facts": [
+        "NYT bestselling series across all 4 books",
+        "Set 126 years in the future (Third Era)",
+        "Letumosis plague has 98% fatality rate",
+        "Fairest (prequel) tells Levana's backstory"
+    ],
+    "keywords": [
+        {"term": "Lunar Gift", "definition": "Ability to manipulate bioelectricity -- control what others see, feel, and do. Most Lunars have it"},
+        {"term": "Letumosis", "definition": "Deadly plague spreading across Earth -- blue spots on skin, no known cure (until Cinder)"},
+        {"term": "Shell", "definition": "A Lunar born without the Lunar gift -- immune to mind control and considered outcasts on Luna"}
+    ],
+    "tips": [
+        "Read in order -- each book adds a new heroine but continues the same overarching plot",
+        "Don't skip 'Fairest' (novella 3.5) -- it makes Levana a far more complex villain",
+        "Stars Above (short story collection) fills in backstories and gives an epilogue"
+    ],
+    "cheatsheet": [
+        "Cinder = Cinderella = cyborg mechanic",
+        "Scarlet = Red Riding Hood = French farmer",
+        "Cress = Rapunzel = satellite hacker",
+        "Winter = Snow White = Lunar princess",
+        "Levana = Evil Queen = Lunar ruler"
+    ],
+    "memory_hook": "Each heroine is a fairy tale character who refuses to wait for rescue. Cinder fixes her own problems (literally, she's a mechanic), Scarlet fights back, Cress hacks her way free, and Winter starts a revolution. The glass slipper is now a metal prosthetic foot."
+}

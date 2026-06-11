@@ -1,0 +1,63 @@
+{
+    "title": "LLM Basics",
+    "subtitle": "Understanding Large Language Models -- How They Work, Why They Matter",
+    "blocks": [
+        {
+            "heading": "What Is an LLM?",
+            "body": "A neural network trained on massive text to predict next tokens. Models like GPT, Claude, Llama encode language patterns in billions of parameters.",
+            "icon": "brain"
+        },
+        {
+            "heading": "Transformer Architecture",
+            "body": "Self-attention lets the model weigh all token relationships at once. Introduced in 'Attention Is All You Need' (2017). Enabled massive parallelization.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Capabilities",
+            "body": "Summarization, translation, code generation, reasoning, creative writing. Best at language tasks with clear patterns in training data.",
+            "icon": "star"
+        },
+        {
+            "heading": "Limitations",
+            "body": "Hallucinations (confident but wrong), no real-time knowledge, struggles with precise math, no memory between conversations.",
+            "icon": "warning"
+        },
+        {
+            "heading": "RAG & Tool Use",
+            "body": "Retrieval-Augmented Generation grounds responses in real documents. Tool use lets LLMs call APIs, search the web, and run code.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "Fine-Tuning & RLHF",
+            "body": "Fine-tuning adapts a base model for specific tasks. RLHF aligns outputs with human preferences using reward models.",
+            "icon": "target"
+        }
+    ],
+    "flow": {
+        "title": "How LLMs Generate Text",
+        "steps": ["Tokenize input", "Self-attention layers", "Feed-forward network", "Output probabilities", "Sample next token"]
+    },
+    "facts": [
+        "GPT-4: ~1.8 trillion parameters",
+        "Training cost: $100M+",
+        "Context windows: up to 1M tokens",
+        "37% of developers use AI coding tools daily"
+    ],
+    "keywords": [
+        {"term": "Token", "definition": "Atomic text unit -- a word or subword piece"},
+        {"term": "Context Window", "definition": "Maximum tokens the model processes at once"},
+        {"term": "Temperature", "definition": "Controls randomness: 0 = deterministic, 1 = creative"}
+    ],
+    "tips": [
+        "Be specific in prompts -- vague inputs give vague outputs",
+        "Use system prompts to set consistent behavior and tone",
+        "Chain-of-thought prompting dramatically improves reasoning"
+    ],
+    "cheatsheet": [
+        "Temp 0.0 = factual/deterministic output",
+        "Temp 1.0 = creative/varied output",
+        "RAG = Retrieval + Generation",
+        "RLHF = Reinforcement Learning from Human Feedback"
+    ],
+    "memory_hook": "LLMs are like autocomplete on steroids -- they predict the next word, but with deep understanding of context, meaning, and nuance across billions of examples."
+}

@@ -1,0 +1,64 @@
+{
+    "title": "Blood Sugar Regulation",
+    "subtitle": "Insulin, Glucagon & Homeostasis -- How Your Body Keeps Blood Glucose Balanced",
+    "blocks": [
+        {
+            "heading": "What Is Homeostasis?",
+            "body": "The body's ability to maintain a stable internal environment despite external changes. Temperature, pH, water balance, and blood glucose are all regulated. Think of it as your body's autopilot system.",
+            "icon": "target"
+        },
+        {
+            "heading": "Insulin -- The Key That Opens Cells",
+            "body": "Produced by beta cells in the pancreas when blood glucose rises (after eating). Insulin tells liver and muscle cells to absorb glucose and store it as glycogen. It LOWERS blood sugar levels.",
+            "icon": "arrow_right"
+        },
+        {
+            "heading": "Glucagon -- The Emergency Reserve",
+            "body": "Produced by alpha cells in the pancreas when blood glucose drops (between meals, exercise). Glucagon tells the liver to break down glycogen back into glucose and release it. It RAISES blood sugar levels.",
+            "icon": "warning"
+        },
+        {
+            "heading": "The Pancreas -- Control Centre",
+            "body": "Both a digestive organ and endocrine gland. Islets of Langerhans contain alpha cells (glucagon) and beta cells (insulin). It constantly monitors blood glucose and adjusts hormone output.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Diabetes Mellitus",
+            "body": "Type 1: immune system destroys beta cells, no insulin produced, requires injections. Type 2: cells become resistant to insulin, linked to obesity and lifestyle. Both cause dangerously high blood sugar.",
+            "icon": "warning"
+        },
+        {
+            "heading": "Negative Feedback Loop",
+            "body": "The mechanism behind blood sugar control. A change triggers a response that reverses the change. Like a thermostat: too hot turns on AC, too cold turns on heating. Self-correcting system.",
+            "icon": "gear"
+        }
+    ],
+    "flow": {
+        "title": "After You Eat a Meal",
+        "steps": ["Blood glucose rises", "Pancreas detects change", "Beta cells release insulin", "Cells absorb glucose", "Blood glucose returns to normal"]
+    },
+    "facts": [
+        "Normal blood glucose: 4-6 mmol/L",
+        "463 million people have diabetes globally",
+        "The pancreas produces ~1.5L of digestive juice daily",
+        "Insulin was discovered in 1921 by Banting & Best"
+    ],
+    "keywords": [
+        {"term": "Glycogen", "definition": "Stored form of glucose in liver and muscles -- broken down when energy is needed"},
+        {"term": "Islets of Langerhans", "definition": "Clusters of hormone-producing cells in the pancreas (alpha + beta cells)"},
+        {"term": "Negative Feedback", "definition": "A response that opposes the original change -- keeps conditions within a narrow range"}
+    ],
+    "tips": [
+        "Remember: Insulin = INTO cells (lowers sugar). Glucagon = Glucose GONE out of liver (raises sugar)",
+        "Always draw the negative feedback loop as a cycle, not a straight line -- examiners love diagrams",
+        "Type 1 vs Type 2 is a common exam question -- know causes, age of onset, and treatments for both"
+    ],
+    "cheatsheet": [
+        "High glucose -> insulin -> glucose absorbed -> levels drop",
+        "Low glucose -> glucagon -> glycogen broken down -> levels rise",
+        "Type 1 = autoimmune, no insulin, injections needed",
+        "Type 2 = insulin resistance, lifestyle-related",
+        "Negative feedback = change triggers opposite response"
+    ],
+    "memory_hook": "Think of insulin and glucagon as a seesaw: when one goes up, the other goes down. Insulin is the 'storage hormone' (puts glucose away) and glucagon is the 'release hormone' (gets glucose out). Together they keep blood sugar perfectly balanced."
+}

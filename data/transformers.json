@@ -1,0 +1,65 @@
+{
+    "title": "Transformers",
+    "subtitle": "The Architecture Behind Every Modern LLM -- From Attention Is All You Need to GPT & Beyond",
+    "blocks": [
+        {
+            "heading": "What Is a Transformer?",
+            "body": "A neural network architecture that processes entire sequences in parallel using self-attention. Replaced RNNs and LSTMs which processed tokens one at a time. Published by Vaswani et al. at Google in 2017. The foundation of GPT, BERT, Claude, Llama, and every modern LLM.",
+            "icon": "brain"
+        },
+        {
+            "heading": "Self-Attention Mechanism",
+            "body": "Each token asks 'how relevant is every other token to me?' Computes Query, Key, Value vectors from input. Attention score = softmax(QK^T / sqrt(d_k)) x V. This lets the model connect 'it' to 'the cat' even if they're 50 tokens apart.",
+            "icon": "target"
+        },
+        {
+            "heading": "Multi-Head Attention",
+            "body": "Instead of one attention calculation, run multiple in parallel (8-128 heads). Each head learns different relationship patterns -- one tracks syntax, another tracks meaning, another tracks position. Outputs are concatenated and projected.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Encoder vs Decoder",
+            "body": "Encoder: reads full input bidirectionally (BERT, for understanding). Decoder: generates tokens left-to-right with causal masking (GPT, for generation). Encoder-Decoder: both (T5, for translation). Most modern LLMs are decoder-only.",
+            "icon": "book"
+        },
+        {
+            "heading": "Positional Encoding",
+            "body": "Transformers have no built-in sense of word order (unlike RNNs). Positional encodings add position info to each token. Original: fixed sine/cosine waves. Modern: RoPE (rotary) or ALiBi which scale better to long contexts.",
+            "icon": "clock"
+        },
+        {
+            "heading": "Feed-Forward Network (FFN)",
+            "body": "After attention, each token passes through a 2-layer MLP independently. This is where factual knowledge is stored. FFN typically has 4x the hidden dimension. Takes up ~2/3 of total model parameters.",
+            "icon": "lightbulb"
+        }
+    ],
+    "flow": {
+        "title": "Data Flow Through a Transformer Block",
+        "steps": ["Input embedding", "Add position", "Multi-head attention", "Add & norm", "Feed-forward", "Add & norm"]
+    },
+    "facts": [
+        "Original paper: 65M params, 6 layers each",
+        "GPT-4: rumored ~1.8T params, 120 layers",
+        "Attention is O(n^2) in sequence length",
+        "'Attention Is All You Need' has 130,000+ citations"
+    ],
+    "keywords": [
+        {"term": "Q, K, V", "definition": "Query (what am I looking for?), Key (what do I contain?), Value (what do I output?). Core of attention mechanism"},
+        {"term": "Causal Masking", "definition": "Prevents decoder tokens from seeing future tokens. Token 5 can only attend to tokens 1-5, not 6+. Enables autoregressive generation"},
+        {"term": "Layer Normalization", "definition": "Normalizes activations within each layer to stabilize training. Applied before or after attention and FFN blocks"}
+    ],
+    "tips": [
+        "Understand Q/K/V intuitively: Q is the question, K is the label on each box, V is the content inside the box you retrieve",
+        "The residual connections (skip connections) are critical -- without them, deep transformers can't train at all",
+        "Most transformer 'knowledge' lives in FFN layers; attention layers handle reasoning and retrieval patterns"
+    ],
+    "cheatsheet": [
+        "Attention(Q,K,V) = softmax(QK^T / sqrt(d_k)) x V",
+        "Multi-head: run h attention ops in parallel, concat results",
+        "Encoder = bidirectional (BERT), Decoder = causal (GPT)",
+        "Each block: Attention -> Add&Norm -> FFN -> Add&Norm",
+        "Params: ~2/3 in FFN, ~1/3 in attention",
+        "Position: sinusoidal (original), RoPE (modern), ALiBi (long ctx)"
+    ],
+    "memory_hook": "A transformer is like a classroom discussion. Each student (token) listens to every other student (self-attention), decides who's most relevant to their question (Q/K scores), takes notes from them (V), then processes those notes privately at their desk (FFN). The teacher (layer norm) keeps everyone on track. Stack 80 classrooms deep and you get GPT-4."
+}

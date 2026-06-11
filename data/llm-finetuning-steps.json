@@ -1,0 +1,65 @@
+{
+    "title": "LLM Fine-Tuning",
+    "subtitle": "A Step-by-Step Guide to Customizing Large Language Models for Your Use Case",
+    "blocks": [
+        {
+            "heading": "Step 1: Define Your Goal",
+            "body": "What should the model do that the base model can't? Classification, summarization, domain Q&A, code generation, tone/style change? A clear task definition determines everything else -- dataset, method, and evaluation.",
+            "icon": "target"
+        },
+        {
+            "heading": "Step 2: Prepare Your Dataset",
+            "body": "Collect instruction-response pairs (minimum ~1,000, ideally 10K+). Clean, deduplicate, and format as JSONL. Common formats: Alpaca (instruction/input/output), ShareGPT (conversations). Quality beats quantity every time.",
+            "icon": "book"
+        },
+        {
+            "heading": "Step 3: Choose Base Model",
+            "body": "Smaller models (7B) are cheaper and faster to iterate. Larger models (70B) have more capacity. Consider license (Llama, Mistral = open), existing strengths, and your GPU budget. Start small, scale up if needed.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Step 4: Pick Your Method",
+            "body": "Full fine-tuning: best quality, needs massive compute. LoRA/QLoRA: 90% quality at 10% cost, single GPU possible. Choose rank (r=16-64), target modules (attention layers), and learning rate (1e-4 to 2e-5).",
+            "icon": "lightbulb"
+        },
+        {
+            "heading": "Step 5: Train & Monitor",
+            "body": "Set epochs (1-3 is usually enough -- more risks overfitting). Watch training loss curve. Use validation set to detect overfitting early. Checkpointing saves progress. Typical training: hours to days depending on model size.",
+            "icon": "clock"
+        },
+        {
+            "heading": "Step 6: Evaluate & Deploy",
+            "body": "Test on held-out data. Run human evaluation (blind A/B tests). Check for regressions on general tasks. Merge LoRA adapters into base model. Deploy via vLLM, TGI, or Ollama. Monitor production performance continuously.",
+            "icon": "rocket"
+        }
+    ],
+    "flow": {
+        "title": "The Fine-Tuning Pipeline",
+        "steps": ["Define task", "Curate data", "Select model", "Configure training", "Train & eval", "Deploy"]
+    },
+    "facts": [
+        "1,000 quality examples can outperform 100K noisy ones",
+        "LoRA fine-tune of 7B model: ~2 hours on 1x A100",
+        "Learning rate 2e-5 is the most common starting point",
+        "Over 50% of enterprises now fine-tune open models"
+    ],
+    "keywords": [
+        {"term": "Epoch", "definition": "One full pass through the training dataset. 1-3 epochs typical for LLM fine-tuning to avoid overfitting"},
+        {"term": "Overfitting", "definition": "Model memorizes training data instead of learning patterns. Signs: low train loss but poor performance on new inputs"},
+        {"term": "Hyperparameters", "definition": "Settings you choose before training: learning rate, batch size, epochs, rank (r), warmup steps, weight decay"}
+    ],
+    "tips": [
+        "Always hold out 10-20% of data for validation -- never train on your test set",
+        "If the model starts repeating training examples verbatim, you're overfitting -- reduce epochs or add data",
+        "Merge and quantize (GGUF/AWQ) your final model for 3-4x faster inference at minimal quality loss"
+    ],
+    "cheatsheet": [
+        "Data format: JSONL with instruction/response pairs",
+        "Learning rate: 1e-4 (LoRA) or 2e-5 (full FT)",
+        "Epochs: 1-3 (less is often more)",
+        "LoRA rank: r=16 default, r=64 for complex tasks",
+        "Batch size: 4-8 per GPU (gradient accumulation if OOM)",
+        "Tools: Hugging Face TRL, Axolotl, Unsloth, LLaMA-Factory"
+    ],
+    "memory_hook": "Fine-tuning is like hiring a brilliant generalist and training them for your specific job. You don't teach them language from scratch (that's pre-training) -- you show them examples of exactly what you need: here's the question, here's the perfect answer. After enough examples, they get it."
+}

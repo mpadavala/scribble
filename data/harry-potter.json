@@ -1,0 +1,64 @@
+{
+    "title": "Harry Potter",
+    "subtitle": "J.K. Rowling's Wizarding World -- The Complete Series at a Glance",
+    "blocks": [
+        {
+            "heading": "The Boy Who Lived",
+            "body": "Orphaned Harry Potter discovers he's a wizard on his 11th birthday. Raised by the cruel Dursleys, he escapes to Hogwarts School of Witchcraft and Wizardry where he finds friendship, purpose, and danger.",
+            "icon": "star"
+        },
+        {
+            "heading": "The Houses of Hogwarts",
+            "body": "Gryffindor (bravery), Slytherin (ambition), Ravenclaw (wisdom), Hufflepuff (loyalty). The Sorting Hat places students based on their core values. Your house shapes your Hogwarts experience.",
+            "icon": "book"
+        },
+        {
+            "heading": "Horcruxes & Deathly Hallows",
+            "body": "Voldemort split his soul into 7 Horcruxes to cheat death. The Deathly Hallows -- Elder Wand, Resurrection Stone, Invisibility Cloak -- together make the Master of Death.",
+            "icon": "warning"
+        },
+        {
+            "heading": "The Golden Trio",
+            "body": "Harry (courage), Hermione (brains), Ron (heart). Their friendship is the series' backbone. Each brings what the others lack -- together they defeat the darkest wizard of all time.",
+            "icon": "target"
+        },
+        {
+            "heading": "Key Themes",
+            "body": "Love conquers evil (Lily's sacrifice). Choice defines us ('It is our choices that show what we truly are'). Death is not to be feared but accepted. Prejudice (pure-blood supremacy) mirrors real-world bigotry.",
+            "icon": "lightbulb"
+        },
+        {
+            "heading": "The Wizarding World",
+            "body": "Diagon Alley for shopping, Ministry of Magic for government, Azkaban for prison. Quidditch is the beloved sport. Owls deliver mail. Wands choose the wizard, not the other way around.",
+            "icon": "rocket"
+        }
+    ],
+    "flow": {
+        "title": "The Seven Books Journey",
+        "steps": ["Philosopher's Stone", "Chamber of Secrets", "Prisoner of Azkaban", "Goblet of Fire", "Order of Phoenix"]
+    },
+    "facts": [
+        "500+ million copies sold worldwide",
+        "Translated into 80+ languages",
+        "8 films grossed $7.7 billion",
+        "Hogwarts founded ~990 AD"
+    ],
+    "keywords": [
+        {"term": "Horcrux", "definition": "Object containing a fragment of a dark wizard's soul -- destroyed to defeat Voldemort"},
+        {"term": "Patronus", "definition": "Guardian of positive energy conjured by 'Expecto Patronum' -- repels Dementors"},
+        {"term": "Muggle", "definition": "Non-magical person. Muggle-born wizards (like Hermione) have no magical parents"}
+    ],
+    "tips": [
+        "Read the books before watching the films -- they contain far more detail and subplots",
+        "Pay attention to Snape's arc from Book 1 -- Rowling planted clues from the very start",
+        "The series matures with its audience -- Book 1 is for kids, Book 7 is young adult"
+    ],
+    "cheatsheet": [
+        "Expelliarmus = disarm opponent",
+        "Expecto Patronum = summon Patronus",
+        "Avada Kedavra = killing curse (Unforgivable)",
+        "Lumos = light from wand tip",
+        "Accio = summon an object to you"
+    ],
+    "memory_hook": "Harry Potter is really about one idea: love is the most powerful magic. Lily's love protected Harry as a baby, Snape's love drove his double life, and Harry's love for his friends gave him the courage to walk willingly to his own death."
+}

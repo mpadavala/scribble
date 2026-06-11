@@ -1,0 +1,82 @@
+{
+    "title": "Vector Databases",
+    "subtitle": "The Storage Engine Behind AI Search -- How Machines Find Meaning, Not Just Keywords",
+    "stats": [
+        {"value": "95%+", "label": "HNSW Recall Rate"},
+        {"value": "~6 KB", "label": "Per 1536-dim Vector"},
+        {"value": "1B+", "label": "Vectors in Production"},
+        {"value": "$4.3B", "label": "Market by 2028"},
+        {"value": "<10ms", "label": "Query Latency"},
+        {"value": "3072", "label": "Max Embedding Dims"}
+    ],
+    "blocks": [
+        {
+            "heading": "What Is a Vector Database?",
+            "body": "A specialized database that stores, indexes, and queries high-dimensional vectors (embeddings). Unlike SQL databases that match exact values, vector DBs find items by semantic similarity. The backbone of RAG, recommendation systems, and AI search.",
+            "icon": "brain"
+        },
+        {
+            "heading": "How Embeddings Work",
+            "body": "Text, images, or audio are converted into dense numerical vectors (768-3072 dimensions) by embedding models. Similar meanings cluster together in vector space. 'dog' and 'puppy' are close; 'dog' and 'airplane' are far apart.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Similarity Search",
+            "body": "Find the K nearest neighbors to a query vector. Cosine similarity measures angle between vectors (most common). Euclidean distance measures straight-line distance. Dot product measures magnitude-weighted similarity.",
+            "icon": "target"
+        },
+        {
+            "heading": "Indexing Algorithms",
+            "body": "Brute force: exact but O(n) -- too slow at scale. HNSW (Hierarchical Navigable Small World): graph-based, fast and accurate. IVF (Inverted File Index): partitions space into clusters. PQ (Product Quantization): compresses vectors for memory savings.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "Top Vector Databases",
+            "body": "Pinecone: fully managed, serverless, easiest to start. Weaviate: open-source, hybrid search built-in. Chroma: lightweight, great for prototyping. Qdrant: Rust-based, high performance. Milvus: enterprise scale. pgvector: Postgres extension.",
+            "icon": "book"
+        },
+        {
+            "heading": "Vector DB vs Traditional DB",
+            "body": "SQL/NoSQL: exact match, structured queries, ACID transactions. Vector DB: approximate nearest neighbor, semantic queries, optimized for embeddings. Many apps use both: vector DB for search, SQL for metadata and filtering.",
+            "icon": "lightbulb"
+        }
+    ],
+    "flow": {
+        "title": "Vector Search Pipeline",
+        "steps": ["Raw data (text/image)", "Embedding model", "Store vectors + metadata", "Query embedded", "ANN search returns top-K"]
+    },
+    "facts": [
+        "HNSW achieves 95%+ recall at millisecond latency",
+        "A single 1536-dim vector = ~6 KB of storage",
+        "Pinecone handles 1B+ vectors in production",
+        "Vector search market projected $4.3B by 2028"
+    ],
+    "highlights": [
+        "Google, Spotify, Netflix all use vector search for recommendations",
+        "pgvector turned Postgres into a vector DB with one extension",
+        "Hybrid search (vector + BM25) outperforms either alone by 15-20%",
+        "Embedding models compress entire documents into a single point in space",
+        "OpenAI's ada-002 processes 8,191 tokens into a single 1536-dim vector",
+        "Weaviate supports 20+ languages for multilingual semantic search",
+        "Vector DBs power image search too -- not just text (CLIP embeddings)"
+    ],
+    "keywords": [
+        {"term": "ANN", "definition": "Approximate Nearest Neighbor -- trades perfect accuracy for massive speed gains. Returns 'close enough' results in milliseconds"},
+        {"term": "HNSW", "definition": "Hierarchical Navigable Small World graph. Most popular index type. Builds a multi-layer graph for fast traversal to nearest neighbors"},
+        {"term": "Metadata Filtering", "definition": "Filter vectors by attributes (date, category, user) before or during similarity search. Combines structured + semantic queries"}
+    ],
+    "tips": [
+        "Start with pgvector if you already use Postgres -- no new infrastructure needed for small scale",
+        "Always store metadata alongside vectors -- you'll need filtering for any real production use case",
+        "Benchmark with YOUR data: index performance varies wildly by dataset size, dimensionality, and query patterns"
+    ],
+    "cheatsheet": [
+        "Cosine similarity: direction matters, not magnitude",
+        "Euclidean distance: straight-line distance in space",
+        "HNSW: fast + accurate, uses more memory",
+        "IVF: memory-efficient, slightly less accurate",
+        "Dimensions: 768 (small models) to 3072 (large)",
+        "Recall@K: % of true neighbors found in top-K results"
+    ],
+    "memory_hook": "A vector database is like a librarian who understands meaning. In a normal library, you search by title or author (exact match). A vector DB librarian says 'oh, you liked THAT book? Here are 5 others that feel similar' -- even if they share zero keywords. It searches by vibes, not words."
+}

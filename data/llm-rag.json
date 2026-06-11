@@ -1,0 +1,65 @@
+{
+    "title": "RAG Architecture",
+    "subtitle": "Retrieval-Augmented Generation -- Grounding LLMs in Your Data for Accurate, Up-to-Date Answers",
+    "blocks": [
+        {
+            "heading": "What Is RAG?",
+            "body": "A pattern that combines retrieval (searching your documents) with generation (LLM response). Instead of relying on training data alone, the model retrieves relevant chunks from your knowledge base and uses them as context to generate grounded answers.",
+            "icon": "brain"
+        },
+        {
+            "heading": "Why RAG Over Fine-Tuning?",
+            "body": "Fine-tuning bakes knowledge into weights (expensive, stale). RAG keeps knowledge external and updatable. Add new docs instantly, no retraining. Full source attribution and auditability. Cost: ~10x cheaper than fine-tuning for knowledge tasks.",
+            "icon": "lightbulb"
+        },
+        {
+            "heading": "Embedding & Vector Search",
+            "body": "Documents are split into chunks (200-1000 tokens), embedded into vectors using models like OpenAI ada-002 or BGE. Stored in vector databases (Pinecone, Weaviate, Chroma, pgvector). Query is embedded and nearest neighbors are retrieved by cosine similarity.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Chunking Strategies",
+            "body": "Fixed-size (simple but breaks context). Recursive character splitting (respects paragraphs). Semantic chunking (groups by meaning). Document-aware (respects headers, tables). Overlap of 10-20% between chunks prevents losing context at boundaries.",
+            "icon": "book"
+        },
+        {
+            "heading": "Advanced RAG Patterns",
+            "body": "Hybrid search: combine vector + keyword (BM25) for better recall. Re-ranking: use cross-encoder to reorder retrieved chunks by relevance. Query expansion: rephrase user query multiple ways. HyDE: generate hypothetical answer, embed that instead.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "Common Failure Modes",
+            "body": "Retrieval misses: relevant docs not found (fix: better chunking, hybrid search). Context stuffing: too many chunks dilute signal (fix: re-ranking, fewer chunks). Hallucination despite context: model ignores retrieved docs (fix: better prompting, citations).",
+            "icon": "warning"
+        }
+    ],
+    "flow": {
+        "title": "RAG Pipeline End-to-End",
+        "steps": ["Ingest docs", "Chunk & embed", "Store in vector DB", "Query embedding", "Retrieve top-K", "LLM generates"]
+    },
+    "facts": [
+        "Top-K retrieval: typically K=3 to K=10 chunks",
+        "Embedding dimensions: 768 to 3072",
+        "Chunk size sweet spot: 256-512 tokens",
+        "RAG reduces hallucination by 40-70%"
+    ],
+    "keywords": [
+        {"term": "Vector Embedding", "definition": "Dense numerical representation of text. Similar meanings produce similar vectors. Enables semantic search beyond keyword matching"},
+        {"term": "Cosine Similarity", "definition": "Measures angle between two vectors (0 to 1). Higher = more similar. The core metric for finding relevant document chunks"},
+        {"term": "Context Window", "definition": "Maximum tokens the LLM can process. Retrieved chunks + prompt + answer must all fit within this limit"}
+    ],
+    "tips": [
+        "Start simple: fixed chunking + basic vector search gets you 80% of the way before optimizing",
+        "Always include source citations in LLM output -- users trust RAG answers they can verify",
+        "Evaluate retrieval separately from generation -- if retrieval fails, no amount of prompting fixes it"
+    ],
+    "cheatsheet": [
+        "Naive RAG: chunk -> embed -> retrieve -> generate",
+        "Advanced RAG: + re-ranking + query expansion + hybrid search",
+        "Chunk overlap: 10-20% prevents boundary information loss",
+        "Embedding models: ada-002, BGE, Cohere, Jina",
+        "Vector DBs: Pinecone, Weaviate, Chroma, Qdrant, pgvector",
+        "Eval metrics: recall@K, MRR, faithfulness, relevance"
+    ],
+    "memory_hook": "RAG is like an open-book exam. The LLM is a smart student who knows language and reasoning (pre-training), but instead of answering from memory alone, they get to look up specific pages in a textbook (retrieval) before writing their answer (generation). The quality of the answer depends on finding the right pages."
+}

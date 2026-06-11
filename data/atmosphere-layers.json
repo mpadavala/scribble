@@ -1,0 +1,64 @@
+{
+    "title": "Atmosphere Layers",
+    "subtitle": "Earth's Protective Blanket -- A High School Guide to the Sky Above Us",
+    "blocks": [
+        {
+            "heading": "Troposphere (0-12 km)",
+            "body": "Where we live and weather happens. Contains 75% of atmosphere's mass. Temperature drops ~6.5C per km (lapse rate). Clouds, rain, wind, storms -- all here.",
+            "icon": "cloud"
+        },
+        {
+            "heading": "Stratosphere (12-50 km)",
+            "body": "Home of the ozone layer (O3) which absorbs UV radiation. Temperature rises with altitude. Jets fly here (calm, no weather). Very dry and stable.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "Mesosphere (50-80 km)",
+            "body": "Coldest layer -- drops to -90C at the top (mesopause). Meteors burn up here creating shooting stars. Too thin for planes, too thick for spacecraft.",
+            "icon": "star"
+        },
+        {
+            "heading": "Thermosphere (80-700 km)",
+            "body": "Extremely hot (up to 2500C) but feels cold due to very few molecules. ISS orbits here (~408 km). Northern lights (aurora) glow in this layer.",
+            "icon": "lightning"
+        },
+        {
+            "heading": "Exosphere (700-10,000 km)",
+            "body": "Outermost layer, gradually fades into space. Satellites orbit here. Molecules can escape Earth's gravity. Mostly hydrogen and helium atoms.",
+            "icon": "target"
+        },
+        {
+            "heading": "Composition of Air",
+            "body": "Nitrogen 78%, Oxygen 21%, Argon 0.93%, CO2 0.04%. These ratios stay nearly constant up to ~80 km. Water vapor varies 0-4% in the troposphere.",
+            "icon": "gear"
+        }
+    ],
+    "flow": {
+        "title": "Layers from Ground to Space",
+        "steps": ["Troposphere 0-12km", "Stratosphere 12-50km", "Mesosphere 50-80km", "Thermosphere 80-700km", "Exosphere 700km+"]
+    },
+    "facts": [
+        "Atmosphere weighs 5.15 x 10^18 kg",
+        "99% of air is below 30 km altitude",
+        "Ozone layer is only 3mm thick if compressed",
+        "Aurora occurs 100-300 km above Earth"
+    ],
+    "keywords": [
+        {"term": "Lapse Rate", "definition": "Temperature decrease with altitude -- about 6.5C per km in troposphere"},
+        {"term": "Ozone Layer", "definition": "O3 shield in stratosphere absorbing 97-99% of UV radiation from the Sun"},
+        {"term": "Mesopause", "definition": "Boundary at ~80 km -- coldest point in Earth's atmosphere at -90C"}
+    ],
+    "tips": [
+        "Remember layers by height order: troposphere is closest, exosphere is farthest",
+        "Temperature alternates: drops in tropo, rises in strato, drops in meso, rises in thermo",
+        "The -pause suffix (tropopause, stratopause) marks the boundary between layers"
+    ],
+    "cheatsheet": [
+        "Tropo = weather, clouds, where we breathe",
+        "Strato = ozone, UV shield, jets fly here",
+        "Meso = shooting stars, coldest layer",
+        "Thermo = ISS, aurora, super hot but thin",
+        "Exo = satellites, fades into space"
+    ],
+    "memory_hook": "Think 'The Sun Makes Things Exciting' -- Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere. Each first letter spells out the order from ground to space!"
+}

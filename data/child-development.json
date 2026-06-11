@@ -1,0 +1,64 @@
+{
+    "title": "Child Development",
+    "subtitle": "B.Ed Foundation Course -- Understanding How Children Grow, Learn & Thrive",
+    "blocks": [
+        {
+            "heading": "What Is Child Development?",
+            "body": "The study of how children grow physically, cognitively, emotionally, and socially from birth through adolescence. A core B.Ed subject linking theory to classroom practice.",
+            "icon": "brain"
+        },
+        {
+            "heading": "Piaget's Cognitive Stages",
+            "body": "Sensorimotor (0-2), Preoperational (2-7), Concrete Operational (7-11), Formal Operational (11+). Children construct knowledge through active exploration at each stage.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Vygotsky's Social Learning",
+            "body": "Zone of Proximal Development (ZPD): the gap between what a child can do alone vs. with guidance. Scaffolding by teachers and peers drives learning forward.",
+            "icon": "target"
+        },
+        {
+            "heading": "Erikson's Psychosocial Stages",
+            "body": "8 stages of identity crisis. Key for teachers: Industry vs. Inferiority (6-12 yrs) -- children need success experiences to build competence and avoid feelings of failure.",
+            "icon": "star"
+        },
+        {
+            "heading": "Language Development",
+            "body": "Chomsky's LAD (innate grammar device) vs. Bruner's LASS (social support). Babbling (6mo), first words (12mo), sentences (2yr), complex grammar (5yr).",
+            "icon": "book"
+        },
+        {
+            "heading": "Inclusive Education",
+            "body": "Every child learns differently. Gardner's Multiple Intelligences, learning disabilities (dyslexia, ADHD), and differentiated instruction ensure no child is left behind.",
+            "icon": "lightbulb"
+        }
+    ],
+    "flow": {
+        "title": "Domains of Child Development",
+        "steps": ["Physical", "Cognitive", "Language", "Social-Emotional", "Moral"]
+    },
+    "facts": [
+        "90% of brain develops by age 5",
+        "Children ask ~300 questions per day",
+        "Play accounts for 80% of early learning",
+        "Attention span = age in minutes (roughly)"
+    ],
+    "keywords": [
+        {"term": "ZPD", "definition": "Zone of Proximal Development -- what a child can do with help but not alone yet"},
+        {"term": "Scaffolding", "definition": "Temporary support structures that help children reach higher understanding"},
+        {"term": "Schema", "definition": "Mental framework for organizing knowledge -- Piaget's building blocks of thought"}
+    ],
+    "tips": [
+        "Observe before intervening -- watch how children solve problems naturally",
+        "Use concrete materials before abstract concepts (Piaget's principle)",
+        "Create a safe emotional environment -- anxious children cannot learn effectively"
+    ],
+    "cheatsheet": [
+        "Piaget = stages, active construction",
+        "Vygotsky = social, ZPD, scaffolding",
+        "Erikson = psychosocial crises, identity",
+        "Kohlberg = moral reasoning (3 levels, 6 stages)",
+        "Bruner = discovery learning, spiral curriculum"
+    ],
+    "memory_hook": "Think of child development like building a house: physical growth is the foundation, cognition is the structure, language is the wiring, and social-emotional skills are what make it a home."
+}

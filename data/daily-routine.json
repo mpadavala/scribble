@@ -1,0 +1,65 @@
+{
+    "title": "The Ideal Daily Routine",
+    "subtitle": "Science-Backed Habits for Peak Performance, Energy & Motivation Every Single Day",
+    "blocks": [
+        {
+            "heading": "Morning Power Hour (5-6 AM)",
+            "body": "Wake at the same time daily -- consistency beats early rising. No phone for first 30 minutes (dopamine protection). Sunlight exposure within 10 min triggers cortisol awakening response. Hydrate immediately: 500ml water before coffee.",
+            "icon": "star"
+        },
+        {
+            "heading": "Move Your Body (6-7 AM)",
+            "body": "20-30 min exercise before breakfast boosts BDNF (brain fertilizer) and serotonin. Doesn't need to be intense -- a brisk walk counts. Exercise is the single most effective antidepressant available. Consistency over intensity.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "Deep Work Block (9 AM - 12 PM)",
+            "body": "Your brain peaks 2-4 hours after waking. Protect this window for your hardest, most creative work. No meetings, no email, no notifications. Use Pomodoro (25 min work, 5 min break) or 90-minute deep focus cycles.",
+            "icon": "brain"
+        },
+        {
+            "heading": "Afternoon Reset (1-3 PM)",
+            "body": "Post-lunch energy dip is biological, not laziness. Take a 10-20 min power nap (NASA found 26 min boosts performance 34%). Handle emails, meetings, and administrative tasks here. Go for a short walk to reset focus.",
+            "icon": "clock"
+        },
+        {
+            "heading": "Evening Wind-Down (7-9 PM)",
+            "body": "Stop screens 1 hour before bed (blue light suppresses melatonin by 50%). Journal 3 wins from today and 3 priorities for tomorrow. Read fiction for 20 min -- reduces stress by 68% (University of Sussex study). Dim all lights.",
+            "icon": "book"
+        },
+        {
+            "heading": "Sleep Optimization (9-10 PM)",
+            "body": "7-9 hours is non-negotiable. Cool room (65-68F/18-20C). Complete darkness. Consistent bedtime matters more than duration. Poor sleep destroys willpower, memory, and motivation. Sleep is the foundation everything else sits on.",
+            "icon": "target"
+        }
+    ],
+    "flow": {
+        "title": "The Daily Energy Curve",
+        "steps": ["Wake + sunlight", "Exercise high", "Deep work peak", "Afternoon dip", "Evening calm", "Sleep restore"]
+    },
+    "facts": [
+        "Morning sunlight sets your circadian clock for 14-16 hrs",
+        "Willpower depletes like a battery throughout the day",
+        "Habits take 66 days to form on average (not 21)",
+        "Top performers sleep 8.5 hrs vs 6.5 for average"
+    ],
+    "keywords": [
+        {"term": "Circadian Rhythm", "definition": "Your 24-hour internal clock. Controls sleep, energy, hormones, and focus. Sunlight and consistency are its primary inputs"},
+        {"term": "Dopamine", "definition": "The motivation molecule. Phone scrolling gives cheap hits and drains your baseline. Earn it through exercise, completion, and cold exposure"},
+        {"term": "Cortisol Awakening Response", "definition": "Natural cortisol spike 30-45 min after waking. Delays with caffeine -- wait 90 min after waking for coffee to avoid crashes"}
+    ],
+    "tips": [
+        "Don't overhaul everything at once -- add ONE habit per week. Stack wins, not pressure",
+        "The 2-minute rule: if motivation is low, commit to just 2 minutes. Starting is 90% of the battle",
+        "Track your habits visually (calendar X method) -- don't break the chain becomes its own motivation"
+    ],
+    "cheatsheet": [
+        "Wake same time daily (even weekends)",
+        "Sunlight + water before phone or coffee",
+        "Hardest work in the first 4 hours",
+        "Move your body every single day (even 10 min)",
+        "No screens 1 hour before bed",
+        "7-9 hours of sleep is the #1 productivity hack"
+    ],
+    "memory_hook": "Your daily routine is a compound interest account. A 1% improvement each day means you're 37x better in a year. Motivation is a spark, but routine is the engine. You don't rise to the level of your goals -- you fall to the level of your systems. Build the system, and motivation follows."
+}

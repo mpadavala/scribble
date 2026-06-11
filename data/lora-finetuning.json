@@ -1,0 +1,65 @@
+{
+    "title": "LoRA Fine-Tuning",
+    "subtitle": "Low-Rank Adaptation of Large Language Models -- Efficient Fine-Tuning Without Breaking the Bank",
+    "blocks": [
+        {
+            "heading": "What Is LoRA?",
+            "body": "A parameter-efficient fine-tuning method that freezes the original model weights and injects small trainable low-rank matrices into each layer. Instead of updating billions of parameters, you only train millions -- 10,000x fewer weights.",
+            "icon": "brain"
+        },
+        {
+            "heading": "The Core Math",
+            "body": "For a weight matrix W (d x d), LoRA adds delta W = B x A where A is (d x r) and B is (r x d). Rank r is typically 4-64, so the trainable params are tiny. Original W stays frozen. At inference, merge BA into W -- zero latency cost.",
+            "icon": "gear"
+        },
+        {
+            "heading": "Why Full Fine-Tuning Is Painful",
+            "body": "A 70B model needs ~140GB VRAM just to load in fp16. Full fine-tuning requires 3-4x that for gradients and optimizer states. That's 400-560GB -- multiple A100 GPUs. LoRA cuts memory to a single GPU in many cases.",
+            "icon": "warning"
+        },
+        {
+            "heading": "QLoRA -- Quantized LoRA",
+            "body": "Combines 4-bit quantization with LoRA. Load the base model in 4-bit (NF4 format), train LoRA adapters in fp16. Fine-tune a 65B model on a single 48GB GPU. Developed by Dettmers et al. (2023). Game-changer for accessibility.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "Alternatives to LoRA",
+            "body": "Prefix Tuning: prepends learnable tokens to input. Adapters: inserts small bottleneck layers. IA3: scales activations with learned vectors (even fewer params). Full fine-tuning: best quality but most expensive. Prompt tuning: soft prompts only.",
+            "icon": "book"
+        },
+        {
+            "heading": "When to Use What",
+            "body": "LoRA: best general-purpose PEFT, good quality-cost balance. QLoRA: limited GPU budget. Full FT: when you need maximum performance and have compute. Prefix/Prompt tuning: very cheap but lower quality. IA3: extreme parameter efficiency.",
+            "icon": "target"
+        }
+    ],
+    "flow": {
+        "title": "LoRA Training Pipeline",
+        "steps": ["Load base model (frozen)", "Attach LoRA adapters", "Train on your data", "Merge adapters into model", "Deploy"]
+    },
+    "facts": [
+        "LoRA trains ~0.1% of total parameters",
+        "Adapter size: typically 1-100 MB vs 140GB base",
+        "QLoRA: 65B model on single 48GB GPU",
+        "Rank r=16 matches full FT on most benchmarks"
+    ],
+    "keywords": [
+        {"term": "PEFT", "definition": "Parameter-Efficient Fine-Tuning -- umbrella term for methods that train only a small subset of model weights"},
+        {"term": "Rank (r)", "definition": "The bottleneck dimension in LoRA matrices. Lower = fewer params, higher = more expressive. Typical: 4-64"},
+        {"term": "Alpha", "definition": "LoRA scaling factor. Controls how much the adapter influences output. Usually set to 2x rank (alpha=32 for r=16)"}
+    ],
+    "tips": [
+        "Start with rank r=16 and alpha=32 -- this works well for most tasks before tuning further",
+        "Apply LoRA to attention layers (q_proj, v_proj) first -- they give the most impact per parameter",
+        "You can stack multiple LoRA adapters for different tasks and swap them at inference time"
+    ],
+    "cheatsheet": [
+        "LoRA: freeze W, train BA where rank r << d",
+        "QLoRA: 4-bit base + fp16 LoRA adapters",
+        "Prefix Tuning: learnable tokens prepended to input",
+        "IA3: learned scaling vectors on K, V, FFN",
+        "Full FT > LoRA > QLoRA > Prefix > Prompt (quality)",
+        "Prompt < Prefix < IA3 < LoRA < QLoRA < Full FT (cost)"
+    ],
+    "memory_hook": "Think of LoRA as teaching a master painter new techniques. Instead of repainting the entire masterpiece (full fine-tuning), you add a thin transparent overlay (low-rank matrices) that subtly adjusts the colors. The original painting stays untouched, the overlay is tiny, and the result looks like a whole new work of art."
+}

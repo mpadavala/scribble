@@ -1,0 +1,64 @@
+{
+    "title": "LoRa & LoRaWAN",
+    "subtitle": "Long Range, Low Power IoT Connectivity -- The Wireless Tech Connecting Billions of Devices",
+    "blocks": [
+        {
+            "heading": "What Is LoRa?",
+            "body": "Long Range radio modulation technique using chirp spread spectrum (CSS). Operates on unlicensed ISM bands (868MHz EU, 915MHz US, 433MHz Asia). Trades data speed for extreme range and low power consumption.",
+            "icon": "rocket"
+        },
+        {
+            "heading": "LoRa vs LoRaWAN",
+            "body": "LoRa = the physical radio layer (modulation). LoRaWAN = the network protocol on top (addressing, security, MAC). Think of LoRa as the engine and LoRaWAN as the road rules. You need both for a complete system.",
+            "icon": "gear"
+        },
+        {
+            "heading": "The Problem It Solves",
+            "body": "WiFi has range limits. Cellular is power-hungry and expensive per device. Bluetooth is too short-range. IoT needs millions of low-cost sensors sending tiny data packets over long distances on coin-cell batteries lasting years.",
+            "icon": "target"
+        },
+        {
+            "heading": "How It Works",
+            "body": "Sensors (end nodes) transmit small packets to gateways via LoRa radio. Gateways forward data to a network server over IP. Star-of-stars topology. No mesh networking needed -- single hop from sensor to gateway.",
+            "icon": "lightbulb"
+        },
+        {
+            "heading": "Alternatives Compared",
+            "body": "Sigfox: similar range but proprietary, limited messages/day. NB-IoT: cellular-based, needs SIM cards, better for mobile. Zigbee/Z-Wave: short range mesh, good indoors. WiFi HaLow: newer, less ecosystem. LoRa wins on openness and battery life.",
+            "icon": "book"
+        },
+        {
+            "heading": "Real-World Use Cases",
+            "body": "Smart agriculture (soil moisture, livestock tracking). Smart cities (parking, waste bins, street lights). Industrial monitoring (vibration, temperature). Water/gas metering. Supply chain tracking. Flood and wildfire detection.",
+            "icon": "star"
+        }
+    ],
+    "flow": {
+        "title": "LoRaWAN Architecture",
+        "steps": ["Sensor Node", "LoRa Radio Link", "Gateway", "Network Server", "Application"]
+    },
+    "facts": [
+        "Range: 5-15 km rural, 2-5 km urban",
+        "Data rate: 0.3 - 50 kbps",
+        "Battery life: 5-10 years on coin cell",
+        "200+ LoRaWAN network operators in 170 countries"
+    ],
+    "keywords": [
+        {"term": "Chirp Spread Spectrum", "definition": "Modulation that sweeps frequency up or down -- resistant to noise, Doppler, and multipath interference"},
+        {"term": "Spreading Factor (SF)", "definition": "SF7 to SF12: higher SF = longer range but slower data rate. Trade-off between distance and throughput"},
+        {"term": "LPWAN", "definition": "Low Power Wide Area Network -- the category LoRa belongs to, designed for IoT at scale"}
+    ],
+    "tips": [
+        "LoRa is NOT for streaming video or large files -- it's for tiny sensor readings (bytes, not megabytes)",
+        "Start prototyping with a $15 ESP32 + SX1276 module -- cheapest way to learn LoRa hands-on",
+        "Antenna placement matters hugely -- raising a gateway antenna by 10m can double your coverage"
+    ],
+    "cheatsheet": [
+        "LoRa = physical layer (radio modulation)",
+        "LoRaWAN = network protocol (MAC, security)",
+        "ISM bands: 868MHz (EU), 915MHz (US), 433MHz (Asia)",
+        "Class A = lowest power, Class B = scheduled, Class C = always listening",
+        "Duty cycle limit: 1% in EU (max 36 sec/hour)"
+    ],
+    "memory_hook": "Think of LoRa as sending postcards, not packages. You can send a postcard (small data) cheaply to anywhere in the city (long range), and the postbox (gateway) needs no power from you. But don't try mailing a TV through it -- that's what WiFi and cellular are for."
+}
